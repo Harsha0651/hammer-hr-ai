@@ -1,5 +1,9 @@
 # 🔨 Hammer AI
 
+## Application Preview
+
+![Hammer AI Dashboard](docs/hammer-ai-dashboard.png)
+
 ### Intelligent Global HR Policy Assistant
 
 An end-to-end, cloud-native Generative AI application that enables employees to access country-specific HR policies through natural language conversations.
