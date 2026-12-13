@@ -1,0 +1,81 @@
+# ==========================================
+# 1. MICROSOFT AGENT FRAMEWORK
+# ==========================================
+
+agent-framework
+agent-framework-foundry
+
+# ==========================================
+# 2. LANGCHAIN AND LANGGRAPH
+# ==========================================
+
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langgraph
+langgraph-checkpoint-sqlite
+
+# ==========================================
+# 3. MICROSOFT FOUNDRY AND OPENAI
+# ==========================================
+
+azure-ai-projects
+azure-ai-inference
+openai
+azure-identity
+
+# ==========================================
+# 4. AZURE DATA AND STORAGE
+# ==========================================
+
+azure-search-documents
+azure-storage-blob
+azure-cosmos
+azure-keyvault-secrets
+
+# ==========================================
+# 5. DOCUMENT PROCESSING AND EMBEDDINGS
+# ==========================================
+
+azure-ai-documentintelligence
+tiktoken
+pypdf
+
+# ==========================================
+# 6. MODEL CONTEXT PROTOCOL
+# ==========================================
+
+mcp
+
+# ==========================================
+# 7. CONFIGURATION AND VALIDATION
+# ==========================================
+
+python-dotenv
+pydantic
+pydantic-settings
+
+# ==========================================
+# 8. API DEVELOPMENT
+# ==========================================
+
+fastapi
+uvicorn
+httpx
+requests
+
+# ==========================================
+# 9. AI EVALUATION AND MONITORING
+# ==========================================
+
+azure-ai-evaluation
+azure-monitor-opentelemetry
+
+# ==========================================
+# 10. TESTING AND CODE QUALITY
+# ==========================================
+
+pytest
+pytest-asyncio
+ruff
